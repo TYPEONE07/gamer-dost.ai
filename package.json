@@ -1,13 +1,21 @@
 {
   "name": "gamer-dost-ai",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Gamer Dost AI - Gaming Assistant by Anshuman Tiwari",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "gaming",
+    "ai",
+    "chatbot",
+    "bgmi",
+    "freefire",
+    "valorant",
+    "minecraft"
+  ],
+  "author": "Anshuman Tiwari",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
