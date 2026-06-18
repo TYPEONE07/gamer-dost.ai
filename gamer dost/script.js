@@ -56,7 +56,7 @@ function sendMessage() {
 
 showTyping();
 
-fetch("http://localhost:3000/chat", {
+fetch("https://gamer-dost-ai.onrender.com/chat", {
     method: "POST",
     headers: {
         "Content-Type": "application/json"
